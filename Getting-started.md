@@ -52,3 +52,5 @@ createSprite('bg.jpg', {
 
 // > Sprite,Foreground,CentreLeft,"bg.jpg",0,240
 ```
+
+For more informations about the functions, check the [API Reference](https://github.com/foreseek/dotosb/wiki/API-Reference)
