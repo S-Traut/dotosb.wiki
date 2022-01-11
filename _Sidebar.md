@@ -1,4 +1,4 @@
 # dotosb wiki 🌿
-#### Getting started
+[Getting started](https://github.com/foreseek/dotosb/wiki/Getting-started)
 #### Examples
 #### API Reference
