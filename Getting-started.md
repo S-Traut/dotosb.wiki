@@ -38,3 +38,16 @@ Sprite,Background,Centre,"bg.jpg",320,240
 //Storyboard Layer 3 (Foreground)
 //Storyboard Layer 4 (Overlay)
 ```
+
+It's also possible to customize the customSprite options using the following code:
+
+```js
+createSprite('bg.jpg', {
+  layer: 'Foreground',
+  origin: 'CentreLeft',
+  x: 0,
+  y: 240
+});
+
+// > Sprite,Foreground,CentreLeft,"bg.jpg",0,240
+```
