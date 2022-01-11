@@ -3,6 +3,7 @@ dotosb is a library that is coming from NPM (node package manager). To initializ
 You can now create a simple JS file (for example storyboard.js) and run ``node storyboard.js`` to execute it.
 
 ---
+# Creating a very simple storyboard
 
 In dotosb, there is some basic functions that can be used to achieve some simple tasks (creating a sprite, giving it parameters). The main workflow is to Create your storyboard, modify its content, and at the end, render it in an osb file that your beatmap gonna read.
 
