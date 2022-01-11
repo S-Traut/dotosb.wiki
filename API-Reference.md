@@ -5,6 +5,9 @@
 
 # Sprite
 ## add
+## param
 ## toString
 
-# newEvent
+# Other functions
+## newEvent
+
