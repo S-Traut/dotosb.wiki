@@ -16,11 +16,11 @@ Storyboard {
 ## createSprite
 Create a sprite object and link it directly to the storyboard object
 
-parameters:
+**parameters**:
 path - Relative path to your sprite, use the path starting from your beatmap folder, e.g "sb/myImage.png"
 options - Configuration object of the sprite
 
-return:
+**return**:
 [Sprite](https://github.com/foreseek/dotosb/wiki/API-Reference#sprite)
 
 example usage:
