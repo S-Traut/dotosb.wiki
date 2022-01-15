@@ -23,7 +23,7 @@ options - Configuration object of the sprite
 **return**:
 [Sprite](https://github.com/foreseek/dotosb/wiki/API-Reference#sprite)
 
-example usage:
+**example usage**:
 ```js
 // Basic sprite creation, without options
 const sprite = storyboard.createSprite('bg.jpg');
@@ -38,6 +38,30 @@ const sprite_advanced = storyboard.createSprite('bg.jpg', {
 ```
 
 ## write
+Output the storyboard content into a file
+
+**parameters**
+file_path - The file path that should be written
+
+**return**
+void
+
+**example usage**:
+```js
+const storyboard = new Storyboard();
+storyboard.write('out.osb');
+
+/* OUTPUT FILE
+[Events]
+//Background and Video events
+//Storyboard Layer 0 (Background)
+//Storyboard Layer 1 (Fail)
+//Storyboard Layer 2 (Pass)
+//Storyboard Layer 3 (Foreground)
+//Storyboard Layer 4 (Overlay)
+*/
+```
+
 ## toString
 
 # Sprite
