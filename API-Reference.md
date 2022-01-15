@@ -21,9 +21,7 @@ Create a sprite object and link it directly to the storyboard object
 - Path: Relative path to your sprite, use the path starting from your beatmap folder, e.g "sb/myImage.png"
 - Options: Configuration object of the sprite
 
-**return**:
-
-[Sprite](https://github.com/foreseek/dotosb/wiki/API-Reference#sprite)
+**return**: [Sprite](https://github.com/foreseek/dotosb/wiki/API-Reference#sprite)
 
 **example usage**:
 ```js
@@ -46,8 +44,7 @@ Output the storyboard content into a file
 
 - file_path: The file path that should be written
 
-**return**
-void
+**return**: void
 
 **example usage**:
 ```js
