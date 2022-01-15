@@ -21,7 +21,7 @@ path - Relative path to your sprite, use the path starting from your beatmap fol
 options - Configuration object of the sprite
 
 return:
-[Sprite](https://github.com/foreseek/dotosb/wiki/API-Reference/sprite)
+[Sprite](https://github.com/foreseek/dotosb/wiki/API-Reference#sprite)
 
 example usage:
 ```js
