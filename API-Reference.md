@@ -78,15 +78,142 @@ console.log(stringified_storyboard);
 ```
 
 # Sprite
+Same as storyboard, sprite have it own object type, which is used to interact with its parameters. Each sprite have a parameter array which contains all the parameters that you can add with the next functions
+
+```js
+Sprite {
+  events: [
+    {
+      type: 'F',
+      easing: 0,
+      start: 0,
+      end: 1000,
+      start_values: [Array],
+      end_values: [Array],
+      stringified: ' F,0,0,1000,0,1'
+    }
+  ],
+  path: 'sb/p.png',
+  origin: 'Centre',
+  layer: 'Background',
+  x: 320,
+  y: 240
+}
+```
+
 ## add
+This function add a new event to the sprite
+
+**parameters**:
+
+- type: The type of the event (F,M,MX,MY...)
+- times: Times of the event
+- values: Values of the event
+- easing (optional): Easing ID
+
+**return**: void
+
+**example usage**:
+
+```js
+const storyboard = new Storyboard();
+const sprite = storyboard.createSprite('sb/p.png');
+
+// F,0,0,1000,0,1
+sprite.add('F', [0, 1000], [0, 1]);
+
+// F,0,0,,1
+sprite.add('F', 0, 1);
+
+// F,18,0,1000,320,240,320,340
+sprite.add('M', [0, 1000], [320, 240, 320, 340], 18);
+```
+
 ## param
+Generate a new parameter event (such as additive)
+
+**parameters**:
+
+- start: beginning of the parameter
+- end: end of the parameter
+- type: type of the parameter ('A' = additive)
+
+**return**: void
+
+**example usage**:
+
+```js
+const storyboard = new Storyboard();
+const sprite = storyboard.createSprite('sb/p.png');
+
+// P,0,0,1000,A
+sprite.param(0, 1000, 'A');
+```
+
 ## createLoop
+Setup an osb loop by giving it an array of events
+
+**params**
+
+- start: Start of the loop
+- loop_count: Number of iterations
+- events: Array of events to be generated
+
+**return**: void
+
+**example usage**:
+
+```js
+const storyboard = new Storyboard();
+const sprite = storyboard.createSprite('sb/p.png');
+
+sprite.createLoop(12451, 4, [
+  newEvent('F', [0, 300], [0, 1]),
+  newEvent('F', [700, 1000], [1, 0]),
+]);
+
+/* OSB OUTPUT
+Sprite,Background,Centre,"sb/p.png",320,240
+ L,12451,4
+  F,0,0,300,0,1
+  F,0,700,1000,1,0
+*/
+```
 ## toString
+Convert a sprite object to a string
+
+**parameters**: none
+
+**return**: String
 
 # Other functions
+dotosb have a bunch of functions that can be used for multiple purposes outside of being dependant on an object.
+
 ## newEvent
+Generate a new detached event
+
+**parameters**: same as **add()** function
+
+**return**: Event object
+ 
 ## newParam
+Generate a new detached parameter event
+
+**parameters**: same as **param()** function
+
+**return**: Param object
+
 ## fromFile
+Convert a storyboard from a .osb file to a Storyboard object
+
+**parameters**:
+
+- path: Path to the .osb file
+
+**return**: Storyboard
 
 # Constant
+There is also a bunch of Constants that are available
+
 ## EVENT_TYPES
+Hashmap of all the event types and their number of parameters required
