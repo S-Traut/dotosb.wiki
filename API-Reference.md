@@ -25,7 +25,10 @@ options - Configuration object of the sprite
 
 example usage:
 ```js
+// Basic sprite creation, without options
 const sprite = storyboard.createSprite('bg.jpg');
+
+// Advanced sprite creation, with options
 const sprite_advanced = storyboard.createSprite('bg.jpg', {
   layer: "Foreground",
   origin: "Centre",
