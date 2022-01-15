@@ -14,6 +14,26 @@ Storyboard {
 ```
 
 ## createSprite
+Create a sprite object and link it directly to the storyboard object
+
+parameters:
+path - Relative path to your sprite, use the path starting from your beatmap folder, e.g "sb/myImage.png"
+options - Configuration object of the sprite
+
+return:
+[Sprite](https://github.com/foreseek/dotosb/wiki/API-Reference/sprite)
+
+example usage:
+```js
+const sprite = storyboard.createSprite('bg.jpg');
+const sprite_advanced = storyboard.createSprite('bg.jpg', {
+  layer: "Foreground",
+  origin: "Centre",
+  x: 320,
+  y: 200
+});
+```
+
 ## write
 ## toString
 
