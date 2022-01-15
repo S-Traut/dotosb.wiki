@@ -63,6 +63,19 @@ storyboard.write('out.osb');
 ```
 
 ## toString
+Converts a storyboard object to a string output, this is the function used to write.
+
+**parameters**: none
+
+**return**: String
+
+**example usage**:
+
+```js
+const storyboard = new Storyboard();
+const stringified_storyboard = storyboard.toString();
+console.log(stringified_storyboard);
+```
 
 # Sprite
 ## add
