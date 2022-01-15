@@ -18,8 +18,8 @@ Create a sprite object and link it directly to the storyboard object
 
 **parameters**:
 
-path - Relative path to your sprite, use the path starting from your beatmap folder, e.g "sb/myImage.png"
-options - Configuration object of the sprite
+- Path: Relative path to your sprite, use the path starting from your beatmap folder, e.g "sb/myImage.png"
+- Options: Configuration object of the sprite
 
 **return**:
 
@@ -44,7 +44,7 @@ Output the storyboard content into a file
 
 **parameters**
 
-file_path - The file path that should be written
+- file_path: The file path that should be written
 
 **return**
 void
